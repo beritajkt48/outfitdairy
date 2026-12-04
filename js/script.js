@@ -21,6 +21,51 @@
    ===================================================== */
 const products = [
   {
+    id: 45,
+    member: "Greesel",
+    category: "Aksesoris",
+    name: "New Era 9FORTY A-Frame Pebble Stone New York Yankees - Topi",
+    image: "img/greesel-1589520.png",
+    image2: "img/greesel-6951716.png",
+    shopeeUrl: "https://s.shopee.co.id/2Vtnq9PFSF"
+  },
+   {
+    id: 44,
+    member: "Christy",
+    category: "Atasan",
+    name: "Wildtime&Co - Fourlane Combine Stripe Shirt Series - Kemeja",
+    image: "img/christy-6485017.png",
+    image2: "img/christy-8308994.png",
+    shopeeUrl: "https://s.shopee.co.id/9fMyN4cwGQ"
+  },
+   {
+    id: 43,
+    member: "Erine",
+    category: "Atasan",
+    name: "Pomelo Embroidered Cardigan",
+    image: "img/erine-4610627.png",
+    image2: "img/erine-9487505.png",
+    shopeeUrl: "https://s.shopee.co.id/5qAFnmbjKr"
+  },
+   {
+    id: 42,
+    member: "Lily",
+    category: "Atasan",
+    name: "COLORBOX Embroidered Long Sleeve Cardigan",
+    image: "img/lily-9767873.png",
+    image2: "img/lily-7794924.png",
+    shopeeUrl: "https://s.shopee.co.id/3qPBPtnMF7"
+  },
+   {
+    id: 41,
+    member: "Delynn",
+    category: "Aksesoris",
+    name: "Kerior Kalung Mata Harimau",
+    image: "img/delynn-1227625.png",
+    image2: "img/delynn-0422870.png",
+    shopeeUrl: "https://s.shopee.co.id/LpJFG7ilM"
+  },
+   {
     id: 40,
     member: "Ella",
     category: "Aksesoris",
