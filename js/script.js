@@ -21,6 +21,96 @@
    ===================================================== */
 const products = [
   {
+    id: 70,
+    member: "Lana",
+    category: "Atasan",
+    name: "TREPUB T-shirt Oversize Blue Love Baju Kaos Korean",
+    image: "img/lana-7822497.png",
+    image2: "img/lana-0030711.png",
+    shopeeUrl: "https://s.shopee.co.id/60Tg6zV7WC"
+  },
+    {
+    id: 69,
+    member: "Indah",
+    category: "Parfum",
+    name: "HMNS - EoN Infusé de Terra EDP - Parfum",
+    image: "img/indah-9857749.png",
+    image2: "img/indah-5470964.png",
+    shopeeUrl: "https://s.shopee.co.id/5AuZ7JoZsV"
+  },
+   {
+    id: 68,
+    member: "Fritzy",
+    category: "Atasan",
+    name: "Converse - Graphic Wordmark Logo Tee T Shirt",
+    image: "img/fritzy-2020365.png",
+    image2: "img/fritzy-4177912.png",
+    shopeeUrl: "https://s.shopee.co.id/2LaNjwzlA7"
+  },
+   {
+    id: 67,
+    member: "Raisha",
+    category: "Atasan",
+    name: "Old Money - Square Neck Slim Fit Bodysuit",
+    image: "img/raisha-4007412.png",
+    image2: "img/raisha-6383653.png",
+    shopeeUrl: "https://s.shopee.co.id/9AQhsLq1QA"
+  },
+   {
+    id: 66,
+    member: "Gita & Delynn",
+    category: "Aksesoris",
+    name: "Glazed id - Earphone Wrapped DIY",
+    image: "img/gitadelynn-9832863.png",
+    image2: "img/gitadelynn-0242182.png",
+    shopeeUrl: "https://s.shopee.co.id/2gDE8G9XCy"
+  },
+   {
+    id: 65,
+    member: "Kathrina",
+    category: "Aksesoris",
+    name: "Deus Ex Machina - Strata Beanie - Topi",
+    image: "img/kathrina-6421965.png",
+    image2: "img/kathrina-3553673.png",
+    shopeeUrl: "https://s.shopee.co.id/9AQhs3NtC8"
+  },
+   {
+    id: 64,
+    member: "Gita",
+    category: "Aksesoris",
+    name: "moving.onn - Kalung Liontin Berlubang Geometris Pink",
+    image: "img/gita-6174806.png",
+    image2: "img/gita-5685480.png",
+    shopeeUrl: "https://s.shopee.co.id/20xXKcQpxb"
+  },
+   {
+    id: 63,
+    member: "Greesel",
+    category: "Aksesoris",
+    name: "Charm - Kalung Liontin Ikan Berwarna",
+    image: "img/greesel-2885013.png",
+    image2: "img/greesel-0248467.png",
+    shopeeUrl: "https://s.shopee.co.id/5AuZ6GOek5"
+  },
+   {
+    id: 62,
+    member: "Olla",
+    category: "Aksesoris",
+    name: "Samo Ondoh - Belt Mondo Bag - Tas",
+    image: "img/olla-9819615.png",
+    image2: "img/olla-3772558.png",
+    shopeeUrl: "https://s.shopee.co.id/5VXPUfADN5"
+  },
+   {
+    id: 61,
+    member: "Gita",
+    category: "Aksesoris",
+    name: "Flirty - Fish Crossbody Bag - Tas Ikan",
+    image: "img/gita-9597746.png",
+    image2: "img/gita-1238649.png",
+    shopeeUrl: "https://s.shopee.co.id/80EkT6Hrs8"
+  },
+   {
     id: 60,
     member: "Christy",
     category: "Atasan",
