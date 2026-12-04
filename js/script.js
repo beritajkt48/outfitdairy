@@ -21,22 +21,13 @@
    ===================================================== */
 const products = [
   {
-    id: 51,
+    id: 50,
     member: "Lana",
     category: "Atasan",
     name: "EMITA BLOOM flowers halter flowy - Mini Dress",
     image: "img/lana-6456657.png",
     image2: "img/lana-7468975.png",
     shopeeUrl: "https://s.shopee.co.id/5fqpdCUCbk"
-  },
-   {
-    id: 50,
-    member: "Cynthia",
-    category: "Atasan",
-    name: "She Wears Sugar – Lover Girl Dress - Mini Dress",
-    image: "img/cynthia-9800485.png",
-    image2: "img/cynthia-4711680.png",
-    shopeeUrl: "https://s.shopee.co.id/7Kz3cI1jqa"
   },
    {
     id: 49,
