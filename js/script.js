@@ -21,6 +21,15 @@
    ===================================================== */
 const products = [
   {
+    id: 40,
+    member: "Ella",
+    category: "Aksesoris",
+    name: "Miniso x Miffy - Penutup Mata",
+    image: "img/ella-iqwehj2.png",
+    image2: "img/ella-iqwehj22.png",
+    shopeeUrl: "https://s.shopee.co.id/3qPBOpjHzM"
+  },
+   {
     id: 39,
     member: "Jemima",
     category: "Atasan",
