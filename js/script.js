@@ -21,6 +21,96 @@
    ===================================================== */
 const products = [
   {
+    id: 60,
+    member: "Christy",
+    category: "Atasan",
+    name: "Bershka - Short Sleeve Sport Print T-Shirt",
+    image: "img/christy-8374792.png",
+    image2: "img/christy-2719359.png",
+    shopeeUrl: "https://s.shopee.co.id/5fqpgJVIX7"
+  },
+   {
+    id: 59,
+    member: "Gita",
+    category: "Atasan",
+    name: "Loyure Store - EDEN Basic Top T-Shirt",
+    image: "img/gita-7898369.png",
+    image2: "img/gita-7166533.png",
+    shopeeUrl: "https://s.shopee.co.id/9V3YFEbk1x"
+  },
+   {
+    id: 58,
+    member: "Intan",
+    category: "Atasan",
+    name: "IWEARGRACIE - Argyle Knit Long Sleeve Top",
+    image: "img/intan-9933164.png",
+    image2: "img/intan-7837701.png",
+    shopeeUrl: "https://s.shopee.co.id/7pvKG0cZPN"
+  },
+   {
+    id: 57,
+    member: "Nala",
+    category: "Atasan",
+    name: "AVICA - Know Who You Are Baby Tee",
+    image: "img/nala-1342070.png",
+    image2: "img/nala-5705148.png",
+    shopeeUrl: "https://s.shopee.co.id/6L6WT4i7NO"
+  },
+   {
+    id: 56,
+    member: "Virgi",
+    category: "Atasan",
+    name: "InKano - Celite Crop Shirt",
+    image: "img/virgi-1749578.png",
+    image2: "img/virgi-1109811.png",
+    shopeeUrl: "https://s.shopee.co.id/1LhqVKpJUf"
+  },
+   {
+    id: 55,
+    member: "Lily",
+    category: "Atasan",
+    name: "SIGNORE - Jaket Chongsam Suede",
+    image: "img/lily-2056324.png",
+    image2: "img/lily-4298137.png",
+    shopeeUrl: "https://s.shopee.co.id/2BGxUhlzFs"
+  },
+   {
+    id: 54,
+    member: "Gracie",
+    category: "Atasan",
+    name: "Thesilversky - Harry Potter T-shirt",
+    image: "img/gracie-4561992.png",
+    image2: "img/gracie-9450898.png",
+    shopeeUrl: "https://s.shopee.co.id/LpJIoVfDO"
+  },
+    {
+    id: 53,
+    member: "Freya",
+    category: "Atasan",
+    name: "Uniqlo - Ribbed Long Sleeve Hoodie",
+    image: "img/freya-5499924.png",
+    image2: "img/freya-8386053.png",
+    shopeeUrl: "https://s.shopee.co.id/2LaNgJSM7k"
+  },
+   {
+    id: 52,
+    member: "Levi",
+    category: "Atasan",
+    name: "Berynette - Colour Block Knit Pullover",
+    image: "img/levi-3962901.png",
+    image2: "img/levi-5708073.png",
+    shopeeUrl: "https://s.shopee.co.id/11505hOLCl"
+  },
+   {
+    id: 51,
+    member: "Cynthia",
+    category: "Atasan",
+    name: "Bershka - Flock Printed Tulle Midi Dress",
+    image: "img/cynthia-4198452.png",
+    image2: "img/cynthia-9174305.png",
+    shopeeUrl: "https://s.shopee.co.id/8fURDcPzpw"
+  },
+   {
     id: 50,
     member: "Lana",
     category: "Atasan",
