@@ -21,6 +21,60 @@
    ===================================================== */
 const products = [
   {
+    id: 51,
+    member: "Lana",
+    category: "Atasan",
+    name: "EMITA BLOOM flowers halter flowy - Mini Dress",
+    image: "img/lana-6456657.png",
+    image2: "img/lana-7468975.png",
+    shopeeUrl: "https://s.shopee.co.id/5fqpdCUCbk"
+  },
+   {
+    id: 50,
+    member: "Cynthia",
+    category: "Atasan",
+    name: "She Wears Sugar – Lover Girl Dress - Mini Dress",
+    image: "img/cynthia-9800485.png",
+    image2: "img/cynthia-4711680.png",
+    shopeeUrl: "https://s.shopee.co.id/7Kz3cI1jqa"
+  },
+   {
+    id: 49,
+    member: "Cynthia",
+    category: "Atasan",
+    name: "She Wears Sugar – Lover Girl Dress - Mini Dress",
+    image: "img/cynthia-9800485.png",
+    image2: "img/cynthia-4711680.png",
+    shopeeUrl: "https://s.shopee.co.id/9AQhnKgDkc"
+  },
+   {
+    id: 48,
+    member: "Feni",
+    category: "Aksesoris",
+    name: "Supreme Denim Camp Cap - Topi",
+    image: "img/feni-5422624.png",
+    image2: "img/feni-5569469.png",
+    shopeeUrl: "https://s.shopee.co.id/40ibdbWU7i"
+  },
+   {
+    id: 47,
+    member: "Lyn",
+    category: "Aksesoris",
+    name: "Longchamp - Le Pliage Green Pouch With Handle - Tas",
+    image: "img/lyn-2120805.png",
+    image2: "img/lyn-0483781.png",
+    shopeeUrl: "https://s.shopee.co.id/907HaX5ow7"
+  },
+   {
+    id: 46,
+    member: "Lyn",
+    category: "Aksesoris",
+    name: "NIKE Futura Washed Cap - Topi",
+    image: "img/lyn-8084966.png",
+    image2: "img/lyn-4036751.png",
+    shopeeUrl: "https://s.shopee.co.id/9Kk7z0MHQ4"
+  },
+   {
     id: 45,
     member: "Greesel",
     category: "Aksesoris",
