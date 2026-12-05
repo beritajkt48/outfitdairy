@@ -21,6 +21,51 @@
    ===================================================== */
 const products = [
   {
+    id: 80,
+    member: "Indah",
+    category: "Bawahan",
+    name: "Mera and Jenar - Dayanara Skirt",
+    image: "img/indah-5965636.png",
+    image2: "img/indah-8926355.png",
+    shopeeUrl: "https://s.shopee.co.id/40id2eGyN0"
+  },
+   {
+    id: 79,
+    member: "Indah",
+    category: "Atasan",
+    name: "Mera and Jenar - Silawarti Top Sleeveless",
+    image: "img/indah-2935746.png",
+    image2: "img/indah-2623180.png",
+    shopeeUrl: "https://s.shopee.co.id/30q5qgJKwG"
+  },
+   {
+    id: 78,
+    member: "Gracie",
+    category: "Atasan",
+    name: "Charlotte Dress / Mini Dress / Dress Wanita",
+    image: "img/gracie-9398143.png",
+    image2: "img/gracie-3102221.png",
+    shopeeUrl: "https://s.shopee.co.id/1LhrrGuhjE"
+  },
+   {
+    id: 77,
+    member: "Kathrina",
+    category: "Atasan",
+    name: "With Love The Brand | Alexie Mini Dress | Halter Neck Fit & Flare Dress | Elegant Feminine Mini Dress",
+    image: "img/kathrina-7780781.png",
+    image2: "img/kathrina-3080844.png",
+    shopeeUrl: "https://s.shopee.co.id/AUw6lyTqKQ"
+  },
+   {
+    id: 76,
+    member: "Delynn",
+    category: "Atasan",
+    name: "With Love The Brand x Shannon | ANGELYN DRESS | Dress Wanita",
+    image: "img/delynn-3740964.png",
+    image2: "img/delynn-2824308.png",
+    shopeeUrl: "https://s.shopee.co.id/6An7br1iRR"
+  },
+   {
     id: 75,
     member: "Fiony",
     category: "Atasan",
