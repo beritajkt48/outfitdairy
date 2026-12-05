@@ -21,6 +21,51 @@
    ===================================================== */
 const products = [
   {
+    id: 85,
+    member: "Gracie",
+    category: "Atasan",
+    name: "Mono-Mart Number Embroidery Short Sleeve Track Jacket",
+    image: "img/gracie-5541450.png",
+    image2: "img/gracie-8690097.png",
+    shopeeUrl: "https://s.shopee.co.id/1CUID0RdP"
+  },
+   {
+    id: 84,
+    member: "Intan",
+    category: "Atasan",
+    name: "Outer Batik wanita modern Cardigan Rayon premium allsize",
+    image: "img/intan-5359354.png",
+    image2: "img/intan-2323543.png",
+    shopeeUrl: "https://s.shopee.co.id/AKcgb48fdE"
+  },
+   {
+    id: 83,
+    member: "Freya",
+    category: "Atasan",
+    name: "[HEYSOUL] Y2k Diagonal Neckline Off Shoulder Mesh Top Slim Atasan Crop Wanita Baju Outer Transparan",
+    image: "img/freya-2765950.png",
+    image2: "img/freya-3760952.png",
+    shopeeUrl: "https://s.shopee.co.id/5VXQpzMIGb"
+  },
+   {
+    id: 82,
+    member: "Aralie",
+    category: "Atasan",
+    name: "LILO Walter Blazer | Blazer Wanita | Outer Wanita | Blazer Oversize Autumn Spring Winter | Outer Musim Dingin | Cardigan Blazer Winter",
+    image: "img/aralie-9273001.png",
+    image2: "img/aralie-2249020.png",
+    shopeeUrl: "https://s.shopee.co.id/9Kk9OoDuDI"
+  },
+   {
+    id: 81,
+    member: "Gita",
+    category: "Atasan",
+    name: "LIBBY Tank Top Curly",
+    image: "img/gita-4793423.png",
+    image2: "img/gita-4168794.png",
+    shopeeUrl: "https://s.shopee.co.id/70MEcNLCQ2"
+  },
+   {
     id: 80,
     member: "Indah",
     category: "Bawahan",
