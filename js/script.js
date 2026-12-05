@@ -41,7 +41,7 @@ const products = [
    {
     id: 73,
     member: "Fera",
-    category: "Aksesoris",
+    category: "Parfum",
     name: "Mykonos Monaco Royale Extrait de Parfume",
     image: "img/fera-6202180.png",
     image2: "img/fera-1994641.png",
