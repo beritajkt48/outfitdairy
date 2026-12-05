@@ -21,6 +21,51 @@
    ===================================================== */
 const products = [
   {
+    id: 75,
+    member: "Fiony",
+    category: "Atasan",
+    name: "RUE | CLASSIC TEE | Atasan Kaos Tshirt Tee Offshoulder Assymetric Logo Basic Casual",
+    image: "img/fiony-7629086.png",
+    image2: "img/fiony-1258158.png",
+    shopeeUrl: "https://s.shopee.co.id/8VB27TjGlS"
+  },
+   {
+    id: 74,
+    member: "Greesel",
+    category: "Atasan",
+    name: "With Love The Brand | AMARA TOP | Atasan Wanita Elegan | Blouse Layered Cantik",
+    image: "img/greesel-7043148.png",
+    image2: "img/greesel-9418524.png",
+    shopeeUrl: "https://s.shopee.co.id/2VtoyGk9jd"
+  },
+   {
+    id: 73,
+    member: "Fera",
+    category: "Aksesoris",
+    name: "Mykonos Monaco Royale Extrait de Parfume",
+    image: "img/fera-6202180.png",
+    image2: "img/fera-1994641.png",
+    shopeeUrl: "https://s.shopee.co.id/9AQiuN1FDt"
+  },
+   {
+    id: 72,
+    member: "Lia",
+    category: "Atasan",
+    name: "Susana Mall - Dress Early Autumn Fairy",
+    image: "img/lia-9733000.png",
+    image2: "img/lia-6804598.png",
+    shopeeUrl: "https://s.shopee.co.id/20xYMzdD43"
+  },
+   {
+    id: 71,
+    member: "Nayla",
+    category: "Atasan",
+    name: "Sweater Rajut Motif Kabel Patchwork Musim Gugur",
+    image: "img/Nayla-0672171.png",
+    image2: "img/Nayla-9089601.png",
+    shopeeUrl: "https://s.shopee.co.id/5VXQXFkxue"
+  },
+   {
     id: 70,
     member: "Lana",
     category: "Atasan",
