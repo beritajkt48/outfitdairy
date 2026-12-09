@@ -26,7 +26,7 @@ const products = [
     category: "Aksesoris",
     name: "Infinix TWS XE05P - ZCLIP 2 Pro - AI ENC Crystal Clear Calls - IP54 - 35 hours total playtime",
     image: "img/fiony-0810264.png",
-    image2: "http://img.otv.my.id/fiony-1996467.png",
+    image2: "https://img.otv.my.id/fiony-1996467.png",
     shopeeUrl: "https://s.shopee.co.id/3LT2fRcWLG"
   },
    {
