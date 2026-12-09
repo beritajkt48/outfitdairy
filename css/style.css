@@ -137,8 +137,11 @@ nav a:hover:focus-visible, .theme-toggle:hover:focus-visible, .chip.active:focus
   .hero h1 { padding: 32px 14px 20px; max-width: none; }
   .hero p { border-left: 0; border-top: var(--rule); padding: 16px 14px; }
 
-  .chip { padding: 14px 16px; }
-  .reset { padding: 0 16px; }
+  /* Filter: turun ke beberapa baris (tidak digeser), Reset di baris sendiri */
+  .toolbar { flex-direction: column; overflow: hidden; }
+  .filters { flex-wrap: wrap; overflow: visible; margin-right: -1px; }
+  .chip { flex: 1 1 auto; padding: 14px 16px; border-bottom: var(--hair); text-align: center; }
+  .reset { width: 100%; padding: 14px 16px; border-left: 0; text-align: center; }
   .count { padding: 10px 14px; }
 
   .info { padding: 10px 10px 12px; }
