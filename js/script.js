@@ -24,7 +24,7 @@ const products = [
     id: 88,
     member: "Oline",
     category: "Aksesoris",
-    name: "OHSOME - Mostorhata Baseball Cap Topi Bisbol Warna Abu Muda Gaya Retro",
+    name: "LeSportsac SNOOPY BACKPACK In SNOOPY BACKPACK L1230E962W23",
     image: "https://img.digitive.my.id/oline-8070915.png",
     image2: "https://img.digitive.my.id/oline-4785063.png",
     shopeeUrl: "https://s.shopee.co.id/6VQ4TxyKxu"
