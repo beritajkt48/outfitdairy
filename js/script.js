@@ -21,6 +21,24 @@
    ===================================================== */
 const products = [
   {
+    id: 90,
+    member: "Daisy",
+    category: "Aksesoris",
+    name: "PM ORIGINAL RIIZE FLUFFY CLUB SERIES MINI POUCH KEYCHAIN SELECTED & BLIND BOX",
+    image: "https://img.digitive.my.id/daisy-9899182.png",
+    image2: "https://img.digitive.my.id/daisy-4788276.png",
+    shopeeUrl: "https://s.shopee.co.id/4qHqW1BjTL"
+  },
+   {
+    id: 89,
+    member: "Indah",
+    category: "Aksesoris",
+    name: "Samo Ondoh Zipper Shopper Bag L Baked Black",
+    image: "https://img.digitive.my.id/indah-1917279.png",
+    image2: "https://img.digitive.my.id/indah-8643249.png",
+    shopeeUrl: "https://s.shopee.co.id/gSHY1fInV"
+  },
+   {
     id: 88,
     member: "Oline",
     category: "Aksesoris",
