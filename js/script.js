@@ -21,6 +21,17 @@
    ===================================================== */
 const products = [
   {
+    id: 86,
+    member: "Christy, Marsha, Fiony",
+    category: "Aksesoris",
+    name: "Infinix TWS XE05P - ZCLIP 2 Pro - AI ENC Crystal Clear Calls - IP54 - 35 hours total playtime",
+    image: "img/christy-1587627.png",
+    image2: "img/marsha-4061109.png",
+     image3: "img/fiony-0810264.png",
+     image4: "http://img.otv.my.id/fiony-1996467.png",
+    shopeeUrl: "https://s.shopee.co.id/3LT2fRcWLG"
+  },
+   {
     id: 85,
     member: "Gracie",
     category: "Atasan",
